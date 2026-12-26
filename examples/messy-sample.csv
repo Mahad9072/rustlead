@@ -1,0 +1,9 @@
+name,email,company,title,phone,city,country,website
+ALI KHAN,Ali.Khan+news@ACME.com,Acme Technologies Pvt Ltd,CEO,0332-3171831,Hyderabad,Pakistan,
+Ali Khan,ali.khan@acme.com,ACME TECHNOLOGIES,CEO,,Hyderabad,Pakistan,https://www.acme.com
+Sara Malik,sara.malik@globex.com,Globex Inc.,Marketing Manager,+44 20 7946 0958,London,UK,
+Info Desk,info@acme.com,Acme,Support,,Hyderabad,Pakistan,
+Temp User,temp.user@mailinator.com,,CEO,,Karachi,Pakistan,
+Bad Row,not-an-email,Nowhere,CEO,,Lahore,Pakistan,
+Fatima Iqbal,fatima.iqbal@gmial.com,,Founder,0300-1234567,Karachi,Pakistan,
+John Smith,john.smith@nexora.com,Nexora Labs LLC,Sales Director,+1 415 555 0132,New York,USA,

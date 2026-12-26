@@ -1,0 +1,13 @@
+[package]
+name = "rustlead"
+version = "0.1.0"
+edition = "2021"
+description = "Fast lead-data pipeline in Rust — ingest, clean, dedupe, enrich, export. Zero dependencies, streaming, parallel."
+license = "MIT"
+
+# Zero external dependencies: pure std Rust.
+# CSV/JSONL parsing, validation, enrichment and parallelism are all in this repo.
+
+[profile.release]
+opt-level = 3
+lto = true
