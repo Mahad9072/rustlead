@@ -134,3 +134,11 @@ is `std` only. 20 tests (17 unit + 3 integration), all passing:
 ## License
 
 MIT
+
+## Dashboard screenshots
+
+![RustLead dashboard](screenshots/dashboard-1.png)
+
+![RustLead pipeline stages](screenshots/dashboard-2.png)
+
+![RustLead results](screenshots/dashboard-3.png)
